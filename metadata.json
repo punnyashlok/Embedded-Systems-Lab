@@ -1,0 +1,6 @@
+{
+  "name": "Embedded Systems Learning Lab",
+  "description": "An interactive dark-themed engineering dashboard teaching embedded C++, microcontroller fundamentals, serial protocols, sensor simulation, motor control, Python monitoring, and debugging through simulated electronics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
